@@ -25,10 +25,9 @@ class PredictionResponse(BaseModel):
 # --- LangGraph Global State ---
 class AgentState(TypedDict):
     game_name : str
-    search_query_override:List[Dict[str,Any]]
+    search_query_override: Optional[str]
     raw_search_data:List[Dict[str,Any]]
     latest_draw_info: Dict[str,Any]
     statistical_metrics:Dict[str,Any]
-    candidate_ticket:List[Dict[str,Any]]
+    candidate_tickets:List[Dict[str,Any]]
     final_explanation:str
-
